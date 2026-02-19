@@ -1,5 +1,5 @@
-# MC886 - Aprendizado de Máquina
-Trabalhos práticos da disciplina MC886 (2025/1) do IC-UNICAMP.
+# IA367 - Aprendizado por Reforço
+Trabalhos práticos da disciplina IA367 (2025/2) da FEEC-UNICAMP.
 
 ## Autores dos labs
 
